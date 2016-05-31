@@ -1,0 +1,1 @@
+Created by [Fred Grott-GrottWorkShop](http://shareme.github.com) and Copyrighted(C) 2016 and licensed under Apache 2.0 License. Android is a Google Inc trademark. The Android Robot logo is licensed under the terms of the Creative Commons Attribution license.
