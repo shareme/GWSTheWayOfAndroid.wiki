@@ -1,10 +1,10 @@
-![androids](img/android-series-2.jpg)
+![androids](https://raw.githubusercontent.com/shareme/GWSTheWayOfAndroid/master/img/android-series-2.jpg)
 
 # GWSTheWayOfAndroid
 
 GWS The Way Of Android is a series of wiki notes and companion code projects geared towards both beginners and advance android application developers.
 
-![gws logo](img/gws_github_header.png)
+![gws logo](https://raw.githubusercontent.com/shareme/GWSTheWayOfAndroid/master/img/gws_github_header.png)
 
 ## Motivation
 
